@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ipfs add -r --quieter . | xargs -I{} ipfs name publish --key='snek.zachariahs.world' /ipfs/{}
